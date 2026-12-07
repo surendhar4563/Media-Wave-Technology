@@ -35,7 +35,7 @@ export default function ECommercePage() {
       <ServicePageBanner title={content.title} />
 
       {/* Intro Split */}
-      <section className="w-full px-6 md:px-10 lg:px-[10vw] py-14 md:py-20">
+      <section className="w-full px-4 sm:px-6 md:px-10 lg:px-[10vw] py-12 sm:py-14 md:py-20">
         <Reveal className="text-center max-w-3xl mx-auto mb-10 md:mb-12">
           <h2 className="mt-0 mw-h2 text-mw-navy text-balance">
             {content.intro.headingPrefix}{" "}
@@ -51,7 +51,7 @@ export default function ECommercePage() {
 
         <div className="w-full grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-stretch">
           <Reveal className="h-full min-w-0">
-            <div className="relative w-full h-full min-h-[240px] sm:min-h-[280px] lg:min-h-0 overflow-hidden rounded-xl border border-mw-border bg-mw-surface">
+            <div className="relative w-full aspect-[16/10] lg:aspect-auto lg:h-full overflow-hidden rounded-xl border border-mw-border bg-mw-surface">
               {introImage ? (
                 /* eslint-disable-next-line @next/next/no-img-element */
                 <img
@@ -96,8 +96,8 @@ export default function ECommercePage() {
       </section>
 
       {/* E-commerce Solutions */}
-      <section className="bg-mw-surface/60 border-y border-mw-border py-14 md:py-20">
-        <div className="max-w-6xl mx-auto px-6 md:px-10">
+      <section className="bg-mw-surface/60 border-y border-mw-border py-12 sm:py-14 md:py-20">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 md:px-10">
           <div className="text-center max-w-2xl mx-auto mb-10 md:mb-14 flex flex-col gap-3">
             <Reveal>
               <h2 className="mw-h2 text-mw-navy">
@@ -120,7 +120,7 @@ export default function ECommercePage() {
                   delayMs={index * 70}
                   className="h-full"
                 >
-                  <article className="h-full rounded-xl bg-mw-white border border-mw-border p-6 sm:p-7 shadow-[0_6px_20px_rgba(20,26,56,0.05)] flex flex-col gap-4 mw-card-hover hover:border-mw-cyan/60">
+                  <article className="h-full rounded-xl bg-mw-white border border-mw-border p-5 sm:p-7 shadow-[0_6px_20px_rgba(20,26,56,0.05)] flex flex-col gap-4 mw-card-hover hover:border-mw-cyan/60">
                     <div className="flex items-center justify-between">
                       <div className="w-11 h-11 rounded-lg bg-mw-cyan-tint border border-mw-cyan/25 flex items-center justify-center text-mw-blue shrink-0">
                         <Icon className="w-5 h-5" aria-hidden="true" />
@@ -144,7 +144,7 @@ export default function ECommercePage() {
       </section>
 
       {/* Cost Factors */}
-      <section className="max-w-6xl mx-auto px-6 md:px-10 pt-14 md:pt-20 pb-16 md:pb-24">
+      <section className="max-w-6xl mx-auto px-4 sm:px-6 md:px-10 pt-12 sm:pt-14 md:pt-20 pb-14 sm:pb-16 md:pb-24">
         <Reveal>
           <h2 className="mw-h2 text-mw-navy mb-4">
             {content.costSection.heading}

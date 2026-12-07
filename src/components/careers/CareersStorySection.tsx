@@ -29,7 +29,7 @@ export function CareersStorySection({
       aria-labelledby="careers-story-heading"
       className="scroll-mt-[12vh] border-b border-mw-border bg-mw-surface"
     >
-      <div className="max-w-4xl mx-auto px-5 sm:px-6 lg:px-10 py-16 md:py-24 flex flex-col items-center gap-12 md:gap-16">
+      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-10 py-14 sm:py-16 md:py-24 flex flex-col items-center gap-10 sm:gap-12 md:gap-16">
         <Reveal className="w-full max-w-3xl text-center">
           <h2
             id="careers-story-heading"
@@ -85,7 +85,7 @@ export function CareersStorySection({
                         <span className="sr-only">{numberLabel}. </span>
                         {card.title}
                       </h3>
-                      <p className="mw-paragraph text-mw-muted text-pretty">
+                      <p className="mw-paragraph text-center sm:text-left text-mw-muted text-pretty">
                         {card.description}
                       </p>
                     </div>

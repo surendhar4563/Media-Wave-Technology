@@ -239,7 +239,7 @@ export function CareerApplicationForm({
   return (
     <div
       id="apply-role"
-      className="scroll-mt-[12vh] p-6 sm:p-8 rounded-lg bg-mw-surface border border-mw-border flex flex-col gap-6"
+      className="scroll-mt-[12vh] p-5 sm:p-8 rounded-lg bg-mw-surface border border-mw-border flex flex-col gap-6"
     >
       <div className="flex flex-col gap-1.5">
         <span className="mw-label uppercase tracking-[0.12em] text-mw-blue">
@@ -285,7 +285,7 @@ export function CareerApplicationForm({
                 }
               }}
               placeholder="Enter your full name"
-              className={`w-full px-3.5 py-2.5 rounded-DEFAULT bg-mw-white border text-mw-ink placeholder:text-mw-subtle font-body text-[15px] focus:outline-none focus:ring-2 ${
+              className={`w-full px-3.5 py-2.5 rounded-DEFAULT bg-mw-white border text-mw-ink placeholder:text-mw-subtle font-body text-[16px] focus:outline-none focus:ring-2 ${
                 errors.candidateName
                   ? "border-mw-error focus:border-mw-error focus:ring-mw-error/20"
                   : "border-mw-border-strong focus:border-mw-cyan focus:ring-mw-cyan/25"
@@ -313,7 +313,7 @@ export function CareerApplicationForm({
                 }
               }}
               placeholder="you@example.com"
-              className={`w-full px-3.5 py-2.5 rounded-DEFAULT bg-mw-white border text-mw-ink placeholder:text-mw-subtle font-body text-[15px] focus:outline-none focus:ring-2 ${
+              className={`w-full px-3.5 py-2.5 rounded-DEFAULT bg-mw-white border text-mw-ink placeholder:text-mw-subtle font-body text-[16px] focus:outline-none focus:ring-2 ${
                 errors.email
                   ? "border-mw-error focus:border-mw-error focus:ring-mw-error/20"
                   : "border-mw-border-strong focus:border-mw-cyan focus:ring-mw-cyan/25"
@@ -341,7 +341,7 @@ export function CareerApplicationForm({
                 }
               }}
               placeholder="+91 98765 43210"
-              className={`w-full px-3.5 py-2.5 rounded-DEFAULT bg-mw-white border text-mw-ink placeholder:text-mw-subtle font-body text-[15px] focus:outline-none focus:ring-2 ${
+              className={`w-full px-3.5 py-2.5 rounded-DEFAULT bg-mw-white border text-mw-ink placeholder:text-mw-subtle font-body text-[16px] focus:outline-none focus:ring-2 ${
                 errors.phone
                   ? "border-mw-error focus:border-mw-error focus:ring-mw-error/20"
                   : "border-mw-border-strong focus:border-mw-cyan focus:ring-mw-cyan/25"
@@ -366,7 +366,7 @@ export function CareerApplicationForm({
                 setValues((prev) => ({ ...prev, experience: e.target.value }))
               }
               placeholder="e.g. 2+ years in React / Node.js"
-              className="w-full px-3.5 py-2.5 rounded-DEFAULT bg-mw-white border border-mw-border-strong text-mw-ink placeholder:text-mw-subtle font-body text-[15px] focus:outline-none focus:border-mw-cyan focus:ring-2 focus:ring-mw-cyan/25"
+              className="w-full px-3.5 py-2.5 rounded-DEFAULT bg-mw-white border border-mw-border-strong text-mw-ink placeholder:text-mw-subtle font-body text-[16px] focus:outline-none focus:border-mw-cyan focus:ring-2 focus:ring-mw-cyan/25"
             />
           </div>
         </div>
@@ -389,7 +389,7 @@ export function CareerApplicationForm({
                 }
               }}
               placeholder="https://github.com/username"
-              className={`w-full px-3.5 py-2.5 rounded-DEFAULT bg-mw-white border text-mw-ink placeholder:text-mw-subtle font-body text-[15px] focus:outline-none focus:ring-2 ${
+              className={`w-full px-3.5 py-2.5 rounded-DEFAULT bg-mw-white border text-mw-ink placeholder:text-mw-subtle font-body text-[16px] focus:outline-none focus:ring-2 ${
                 errors.portfolioUrl
                   ? "border-mw-error focus:border-mw-error focus:ring-mw-error/20"
                   : "border-mw-border-strong focus:border-mw-cyan focus:ring-mw-cyan/25"
@@ -452,15 +452,15 @@ export function CareerApplicationForm({
               setValues((prev) => ({ ...prev, coverNote: e.target.value }))
             }
             placeholder="Briefly share recent projects, notice period, or preferred office (Chennai / Trichy)..."
-            className="w-full px-3.5 py-2.5 rounded-DEFAULT bg-mw-white border border-mw-border-strong text-mw-ink placeholder:text-mw-subtle font-body text-[15px] focus:outline-none focus:border-mw-cyan focus:ring-2 focus:ring-mw-cyan/25"
+            className="w-full px-3.5 py-2.5 rounded-DEFAULT bg-mw-white border border-mw-border-strong text-mw-ink placeholder:text-mw-subtle font-body text-[16px] focus:outline-none focus:border-mw-cyan focus:ring-2 focus:ring-mw-cyan/25"
           />
         </div>
 
-        <div className="flex flex-wrap items-center justify-between gap-4 pt-1">
+        <div className="flex flex-col sm:flex-row sm:flex-wrap sm:items-center justify-between gap-4 pt-1">
           <button
             type="submit"
             disabled={isSubmitting}
-            className="mw-cta-btn mw-btn-text inline-flex items-center justify-center gap-2 px-6 py-3 rounded-md bg-mw-cyan text-mw-cyan-ink uppercase hover:bg-mw-cyan-hover disabled:opacity-60 disabled:cursor-not-allowed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mw-navy"
+            className="mw-cta-btn mw-btn-text w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-md bg-mw-cyan text-mw-cyan-ink uppercase hover:bg-mw-cyan-hover disabled:opacity-60 disabled:cursor-not-allowed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mw-navy"
           >
             <span>{isSubmitting ? "Submitting..." : "Submit Application"}</span>
             <Send className="w-4 h-4" aria-hidden="true" />

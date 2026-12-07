@@ -36,7 +36,7 @@ export function CareersHeroSection({
 }: CareersHeroSectionProps) {
   return (
     <section className="border-b border-mw-border bg-mw-white lg:min-h-[65vh] lg:flex lg:items-center">
-      <div className="w-full max-w-7xl mx-auto px-5 sm:px-6 lg:px-10 py-14 md:py-16 lg:py-[80px] grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+      <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 py-12 sm:py-14 md:py-16 lg:py-[80px] grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-center">
         <div className="lg:col-span-7 flex flex-col gap-6">
           <Reveal delayMs={0}>
             <div className="flex flex-wrap items-center gap-3 mw-label uppercase tracking-[0.12em]">

@@ -94,7 +94,7 @@ export function TestimonialCarouselSection() {
       onKeyDown={handleKeyDown}
       className="bg-mw-white border-b border-mw-border"
     >
-      <div className="w-full px-5 sm:px-8 lg:px-6 py-20 md:py-28">
+      <div className="w-full px-4 sm:px-8 lg:px-6 py-14 sm:py-20 md:py-28">
         <Reveal>
           <div className="mx-auto w-full max-w-xl lg:max-w-none lg:w-[calc(min(38vw,580px)*2+2rem)] overflow-hidden touch-pan-y">
             <div
@@ -113,7 +113,7 @@ export function TestimonialCarouselSection() {
                   {pageItems.map((entry) => (
                     <article
                       key={entry.id}
-                      className="flex flex-col justify-start rounded-2xl border border-mw-border bg-mw-white p-8 sm:p-10 md:p-12 min-h-[230px] sm:min-h-[250px] transition-colors duration-200 hover:border-mw-cyan/50"
+                      className="flex flex-col justify-start rounded-2xl border border-mw-border bg-mw-white p-6 sm:p-10 md:p-12 min-h-[210px] sm:min-h-[250px] transition-colors duration-200 hover:border-mw-cyan/50"
                     >
                       <h3 className="mw-h3 font-bold text-mw-navy">
                         <span className="inline-block pb-2 border-b-2 border-mw-cyan/60">
@@ -135,7 +135,7 @@ export function TestimonialCarouselSection() {
           <div
             role="tablist"
             aria-label="Testimonial pages"
-            className="mt-10 flex items-center justify-center gap-2"
+            className="mt-8 sm:mt-10 flex items-center justify-center gap-0.5 sm:gap-1"
           >
             {pages.map((_, pageIndex) => {
               const isActive = pageIndex === safeActivePage;
@@ -147,7 +147,7 @@ export function TestimonialCarouselSection() {
                   aria-selected={isActive}
                   aria-label={`Show testimonial page ${pageIndex + 1} of ${totalPages}`}
                   onClick={() => goToPage(pageIndex)}
-                  className="inline-flex h-8 w-8 items-center justify-center rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mw-cyan focus-visible:ring-offset-2"
+                  className="inline-flex h-11 w-11 items-center justify-center rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mw-cyan focus-visible:ring-offset-2"
                 >
                   {isActive ? (
                     <span className="flex h-5 w-5 items-center justify-center rounded-full border-[1.75px] border-mw-cyan transition-all duration-200">

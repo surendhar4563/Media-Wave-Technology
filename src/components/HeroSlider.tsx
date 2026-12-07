@@ -337,7 +337,11 @@ export function HeroSlider({ slides }: HeroSliderProps) {
       <div
         key={`${slide.id}-${mode}-${transitionId}`}
         aria-hidden={mode === "exiting"}
-        className={`absolute inset-0 ${zClass} ${animClass}`}
+        className={`${
+          mode === "active"
+            ? "relative min-h-[inherit] md:absolute md:inset-0"
+            : "absolute inset-0"
+        } ${zClass} ${animClass}`}
       >
         {/* Slide Background Image + Interactive Parallax & Subtle Ken Burns */}
         <div className="absolute inset-0 overflow-hidden bg-mw-navy-deep">
@@ -368,9 +372,9 @@ export function HeroSlider({ slides }: HeroSliderProps) {
         </div>
 
         {/* Synchronized Kinetic Typography & Dual CTA Block */}
-        <div className="relative z-10 h-full w-full max-w-7xl mx-auto px-gutter-lg md:px-12 pt-6 pb-24 sm:pt-10 sm:pb-28 flex flex-col justify-center">
+        <div className="relative z-10 min-h-[inherit] md:h-full w-full max-w-7xl mx-auto px-4 sm:px-6 md:px-12 pt-8 pb-32 sm:pt-10 sm:pb-28 flex flex-col justify-center">
           <div
-            className={`w-full md:w-[78%] lg:w-[60%] max-w-[700px] flex flex-col items-start text-left gap-4 sm:gap-5 ${
+            className={`w-full md:w-[78%] lg:w-[60%] max-w-[700px] flex flex-col items-start text-left gap-3.5 sm:gap-5 ${
               isExiting ? "hero-text-exit" : ""
             }`}
           >
@@ -432,7 +436,7 @@ export function HeroSlider({ slides }: HeroSliderProps) {
 
             {/* Dual Interactive CTA Row */}
             <div
-              className={`flex flex-wrap items-center gap-3.5 pt-2 ${
+              className={`w-full sm:w-auto flex flex-col min-[380px]:flex-row flex-wrap items-stretch min-[380px]:items-center gap-3 sm:gap-3.5 pt-2 ${
                 mode === "active" && !prefersReducedMotion
                   ? "hero-text-reveal"
                   : ""
@@ -446,7 +450,7 @@ export function HeroSlider({ slides }: HeroSliderProps) {
               <Link
                 href="/services"
                 tabIndex={mode === "active" ? 0 : -1}
-                className="group mw-cta-btn mw-btn-text inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-md bg-mw-cyan text-mw-cyan-ink uppercase hover:bg-mw-cyan-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mw-cyan-light focus-visible:ring-offset-2 focus-visible:ring-offset-mw-navy-deep"
+                className="group mw-cta-btn mw-btn-text inline-flex items-center justify-center gap-2 py-3 px-5 sm:py-3.5 sm:px-6 rounded-md bg-mw-cyan text-mw-cyan-ink uppercase hover:bg-mw-cyan-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mw-cyan-light focus-visible:ring-offset-2 focus-visible:ring-offset-mw-navy-deep"
               >
                 <span>EXPLORE SERVICES</span>
                 <ArrowRight
@@ -458,7 +462,7 @@ export function HeroSlider({ slides }: HeroSliderProps) {
               <Link
                 href={`/contact?service=${encodeURIComponent(serviceSlug)}`}
                 tabIndex={mode === "active" ? 0 : -1}
-                className="mw-cta-btn mw-cta-btn-secondary mw-btn-text inline-flex items-center justify-center py-3.5 px-6 rounded-md border border-white/35 bg-white/10 backdrop-blur-md text-white uppercase hover:border-mw-cyan-light hover:bg-white/15 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mw-cyan-light focus-visible:ring-offset-2 focus-visible:ring-offset-mw-navy-deep"
+                className="mw-cta-btn mw-cta-btn-secondary mw-btn-text inline-flex items-center justify-center py-3 px-5 sm:py-3.5 sm:px-6 rounded-md border border-white/35 bg-white/10 backdrop-blur-md text-white uppercase hover:border-mw-cyan-light hover:bg-white/15 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mw-cyan-light focus-visible:ring-offset-2 focus-visible:ring-offset-mw-navy-deep"
               >
                 START A PROJECT
               </Link>
@@ -492,14 +496,14 @@ export function HeroSlider({ slides }: HeroSliderProps) {
       {activeSlide && renderSlide(activeSlide, activeIndex, "active")}
 
       {slideCount > 1 && (
-        <div className="pointer-events-none absolute inset-x-0 bottom-5 sm:bottom-7 z-30">
-          <div className="max-w-7xl mx-auto px-gutter-lg md:px-12 grid grid-cols-1 justify-items-center gap-2 sm:grid-cols-[1fr_auto_1fr] sm:items-center">
+        <div className="pointer-events-none absolute inset-x-0 bottom-4 sm:bottom-7 z-30">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-12 grid grid-cols-1 justify-items-center gap-2 sm:grid-cols-[1fr_auto_1fr] sm:items-center">
             <div className="hidden sm:block" aria-hidden="true" />
             {/* Progress Slide Indicators */}
             <div
               role="tablist"
               aria-label="Hero slide indicators"
-              className="pointer-events-auto flex items-center justify-center gap-2.5 sm:gap-3 sm:justify-self-center"
+              className="pointer-events-auto flex items-center justify-center gap-1.5 sm:gap-3 sm:justify-self-center"
             >
               {slides.map((slide, idx) => {
                 const isActive = idx === activeIndex;
@@ -511,7 +515,7 @@ export function HeroSlider({ slides }: HeroSliderProps) {
                     aria-selected={isActive}
                     aria-label={`Go to slide ${idx + 1} of ${slideCount}: ${slide.headline}`}
                     onClick={() => triggerSlideChange(idx)}
-                    className="group relative flex items-center gap-2 py-2 px-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mw-cyan rounded-sm"
+                    className="group relative flex items-center justify-center py-3 px-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mw-cyan rounded-sm"
                   >
                     <span
                       className={`relative block h-1 overflow-hidden rounded-full transition-all duration-300 ${
@@ -540,7 +544,7 @@ export function HeroSlider({ slides }: HeroSliderProps) {
                 type="button"
                 aria-label="Previous slide"
                 onClick={goPrev}
-                className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/25 bg-mw-navy-deep/55 backdrop-blur-md text-white transition-all duration-200 hover:border-mw-cyan-light hover:bg-mw-cyan/20 hover:text-mw-cyan-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mw-cyan"
+                className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/25 bg-mw-navy-deep/55 backdrop-blur-md text-white transition-all duration-200 hover:border-mw-cyan-light hover:bg-mw-cyan/20 hover:text-mw-cyan-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mw-cyan"
               >
                 <ChevronLeft className="w-5 h-5" aria-hidden="true" />
               </button>
@@ -548,7 +552,7 @@ export function HeroSlider({ slides }: HeroSliderProps) {
                 type="button"
                 aria-label="Next slide"
                 onClick={goNext}
-                className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/25 bg-mw-navy-deep/55 backdrop-blur-md text-white transition-all duration-200 hover:border-mw-cyan-light hover:bg-mw-cyan/20 hover:text-mw-cyan-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mw-cyan"
+                className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/25 bg-mw-navy-deep/55 backdrop-blur-md text-white transition-all duration-200 hover:border-mw-cyan-light hover:bg-mw-cyan/20 hover:text-mw-cyan-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mw-cyan"
               >
                 <ChevronRight className="w-5 h-5" aria-hidden="true" />
               </button>

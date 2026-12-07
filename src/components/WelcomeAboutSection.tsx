@@ -20,11 +20,11 @@ export function WelcomeAboutSection() {
       aria-labelledby="welcome-about-heading"
       className="bg-mw-white border-b border-mw-border"
     >
-      <div className="max-w-7xl mx-auto px-6 md:px-12 py-20 md:py-28">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-12 py-14 sm:py-20 md:py-28">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-16 items-start">
           {/* Left column: About image slot + contained bottom-left Media Wave chevron emblem */}
           <Reveal className="lg:col-span-6">
-            <div className="relative aspect-square w-full max-w-[520px] overflow-hidden rounded-lg border border-mw-border bg-mw-surface-alt">
+            <div className="relative aspect-square w-full max-w-[520px] mx-auto lg:mx-0 overflow-hidden rounded-lg border border-mw-border bg-mw-surface-alt">
               {aboutImage ? (
                 /* eslint-disable-next-line @next/next/no-img-element */
                 <img

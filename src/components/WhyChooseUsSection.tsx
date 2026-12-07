@@ -20,13 +20,13 @@ export function WhyChooseUsSection() {
       aria-labelledby="why-choose-us-heading"
       className="bg-mw-white border-b border-mw-border"
     >
-      <div className="max-w-7xl mx-auto px-6 md:px-12 py-20 md:py-28">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-12 py-14 sm:py-20 md:py-28">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 sm:gap-12 lg:gap-16 items-center">
           {/* Left column: Ghosted watermark, heading with cyan bar, intro & checklist */}
-          <div className="lg:col-span-6 relative pt-4 lg:pt-0">
+          <div className="lg:col-span-6 relative pt-4 lg:pt-0 min-w-0">
             <span
               aria-hidden="true"
-              className="pointer-events-none select-none absolute -top-10 left-0 sm:left-4 text-[5rem] sm:text-[6.25rem] font-bold leading-none tracking-tight text-transparent [-webkit-text-stroke:1.5px_rgba(34,42,85,0.08)]"
+              className="pointer-events-none select-none absolute -top-6 sm:-top-10 left-0 sm:left-4 text-[3.25rem] min-[375px]:text-[4rem] sm:text-[5.5rem] lg:text-[6.25rem] font-bold leading-none tracking-tight text-transparent [-webkit-text-stroke:1.5px_rgba(34,42,85,0.08)]"
             >
               Feature
             </span>
@@ -56,15 +56,15 @@ export function WhyChooseUsSection() {
                 </p>
               </Reveal>
 
-              <ul className="mt-8 space-y-5">
+              <ul className="mt-7 sm:mt-8 space-y-4 sm:space-y-5">
                 {WHY_CHOOSE_US_ITEMS.map((item, index) => (
                   <Reveal
                     as="li"
                     key={index}
                     delayMs={index * 60}
-                    className="flex items-start gap-4"
+                    className="flex items-start gap-3.5 sm:gap-4"
                   >
-                    <span className="mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-mw-white border border-mw-border/70 shadow-[0_6px_18px_-6px_rgba(34,42,85,0.16)] text-mw-cyan">
+                    <span className="mt-0.5 flex h-9 w-9 sm:h-10 sm:w-10 shrink-0 items-center justify-center rounded-full bg-mw-white border border-mw-border/70 shadow-[0_6px_18px_-6px_rgba(34,42,85,0.16)] text-mw-cyan">
                       <Check
                         className="h-4 w-4 stroke-[2.75]"
                         aria-hidden="true"

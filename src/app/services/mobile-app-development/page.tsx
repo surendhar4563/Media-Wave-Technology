@@ -61,7 +61,7 @@ export default function MobileAppDevelopmentPage() {
       <ServicePageBanner title={content.title} />
 
       {/* Intro Split */}
-      <section className="w-full px-6 md:px-10 lg:px-[10vw] py-14 md:py-20">
+      <section className="w-full px-4 sm:px-6 md:px-10 lg:px-[10vw] py-12 sm:py-14 md:py-20">
         <Reveal className="text-center max-w-3xl mx-auto mb-10 md:mb-12">
           <h2 className="mt-0 mw-h2 text-mw-navy text-balance">
             {content.intro.headingPrefix}{" "}
@@ -91,7 +91,7 @@ export default function MobileAppDevelopmentPage() {
           </div>
 
           <Reveal className="h-full min-w-0" delayMs={100}>
-            <div className="relative w-full h-full min-h-[240px] sm:min-h-[280px] lg:min-h-0 overflow-hidden rounded-xl border border-mw-border bg-mw-surface">
+            <div className="relative w-full aspect-[16/10] lg:aspect-auto lg:h-full overflow-hidden rounded-xl border border-mw-border bg-mw-surface">
               {introImage ? (
                 /* eslint-disable-next-line @next/next/no-img-element */
                 <img
@@ -128,8 +128,8 @@ export default function MobileAppDevelopmentPage() {
       </section>
 
       {/* SECTION 2 — What Your App Can Include */}
-      <section className="bg-mw-white border-t border-mw-border/70 py-14 md:py-20">
-        <div className="max-w-6xl mx-auto px-6 md:px-10">
+      <section className="bg-mw-white border-t border-mw-border/70 py-12 sm:py-14 md:py-20">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 md:px-10">
           <div className="text-center max-w-2xl mx-auto mb-10 md:mb-14 flex flex-col gap-3">
             <Reveal>
               <h2 className="mw-h2 text-mw-navy">
@@ -152,7 +152,7 @@ export default function MobileAppDevelopmentPage() {
                   delayMs={(index % 2) * 80}
                   className="h-full min-w-0"
                 >
-                  <article className="h-full rounded-xl bg-mw-surface/60 border border-mw-border p-6 sm:p-7 shadow-[0_4px_16px_rgba(20,26,56,0.04)] flex items-start gap-4 mw-card-hover hover:bg-mw-white hover:border-mw-cyan/60">
+                  <article className="h-full rounded-xl bg-mw-surface/60 border border-mw-border p-5 sm:p-7 shadow-[0_4px_16px_rgba(20,26,56,0.04)] flex items-start gap-3.5 sm:gap-4 mw-card-hover hover:bg-mw-white hover:border-mw-cyan/60">
                     <div className="w-11 h-11 rounded-lg bg-mw-cyan-tint border border-mw-cyan/25 flex items-center justify-center text-mw-blue shrink-0 mt-0.5">
                       <Icon className="w-5 h-5" aria-hidden="true" />
                     </div>
@@ -173,8 +173,8 @@ export default function MobileAppDevelopmentPage() {
       </section>
 
       {/* SECTION 3 — Our App Development Process */}
-      <section className="bg-mw-surface/60 border-y border-mw-border py-14 md:py-20">
-        <div className="w-full max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-10 xl:px-12">
+      <section className="bg-mw-surface/60 border-y border-mw-border py-12 sm:py-14 md:py-20">
+        <div className="w-full max-w-[1440px] mx-auto px-4 sm:px-8 lg:px-10 xl:px-12">
           <div className="text-center max-w-2xl mx-auto mb-12 md:mb-16 flex flex-col gap-3">
             <Reveal>
               <h2 className="mw-h2 text-mw-navy">
@@ -206,17 +206,17 @@ export default function MobileAppDevelopmentPage() {
                     delayMs={index * 80}
                     className="h-full min-w-0"
                   >
-                    <div className="h-full flex flex-row items-start gap-4 md:flex-col md:items-center md:gap-5">
+                    <div className="h-full flex flex-col items-start gap-3 sm:flex-row sm:items-start sm:gap-4 md:flex-col md:items-center md:gap-5">
                       <div
                         aria-hidden="true"
-                        className="relative z-10 flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-mw-white border-2 border-mw-cyan shadow-[0_8px_20px_-8px_rgba(20,26,56,0.18)]"
+                        className="relative z-10 flex h-12 w-12 sm:h-14 sm:w-14 shrink-0 items-center justify-center rounded-full bg-mw-white border-2 border-mw-cyan shadow-[0_8px_20px_-8px_rgba(20,26,56,0.18)]"
                       >
-                        <span className="font-display text-base font-bold tracking-tight text-mw-navy tabular-nums">
+                        <span className="font-display text-sm sm:text-base font-bold tracking-tight text-mw-navy tabular-nums">
                           {step.number}
                         </span>
                       </div>
 
-                      <article className="flex-1 w-full rounded-xl bg-mw-white border border-mw-border p-6 sm:p-7 shadow-[0_6px_20px_rgba(20,26,56,0.05)] flex flex-col gap-3 mw-card-hover hover:border-mw-cyan/60">
+                      <article className="flex-1 w-full rounded-xl bg-mw-white border border-mw-border p-5 sm:p-7 shadow-[0_6px_20px_rgba(20,26,56,0.05)] flex flex-col gap-3 mw-card-hover hover:border-mw-cyan/60">
                         <div className="flex items-center gap-2.5">
                           <div className="w-9 h-9 rounded-lg bg-mw-cyan-tint border border-mw-cyan/25 flex items-center justify-center text-mw-blue shrink-0">
                             <Icon className="w-[18px] h-[18px]" aria-hidden="true" />
@@ -240,10 +240,10 @@ export default function MobileAppDevelopmentPage() {
       </section>
 
       {/* Technologies & Features */}
-      <section className="max-w-5xl mx-auto px-6 md:px-10 pt-14 md:pt-20 pb-16 md:pb-20">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-12">
+      <section className="max-w-5xl mx-auto px-4 sm:px-6 md:px-10 pt-12 sm:pt-14 md:pt-20 pb-14 sm:pb-16 md:pb-20">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-10 md:gap-12">
           <Reveal className="h-full min-w-0">
-            <div className="h-full flex flex-col gap-5 p-6 sm:p-8 rounded-lg border border-mw-border bg-mw-surface/60">
+            <div className="h-full flex flex-col gap-5 p-5 sm:p-8 rounded-lg border border-mw-border bg-mw-surface/60">
               <div className="flex flex-col items-center text-center gap-2">
                 <Lightbulb className="w-8 h-8 text-mw-cyan" aria-hidden="true" />
                 <h3 className="mw-h3 font-bold text-mw-navy uppercase">
@@ -267,7 +267,7 @@ export default function MobileAppDevelopmentPage() {
           </Reveal>
 
           <Reveal delayMs={100} className="h-full min-w-0">
-            <div className="h-full flex flex-col gap-5 p-6 sm:p-8 rounded-lg border border-mw-border bg-mw-surface/60">
+            <div className="h-full flex flex-col gap-5 p-5 sm:p-8 rounded-lg border border-mw-border bg-mw-surface/60">
               <div className="flex flex-col items-center text-center gap-2">
                 <Box className="w-8 h-8 text-mw-cyan" aria-hidden="true" />
                 <h3 className="mw-h3 font-bold text-mw-navy uppercase">
@@ -293,15 +293,15 @@ export default function MobileAppDevelopmentPage() {
       </section>
 
       {/* 6-Step Process Grid */}
-      <section className="max-w-6xl mx-auto px-6 md:px-10 pb-16 md:pb-24">
-        <div className="bg-mw-surface border border-mw-border rounded-lg p-7 sm:p-10 grid grid-cols-2 md:grid-cols-3 gap-6">
+      <section className="max-w-6xl mx-auto px-4 sm:px-6 md:px-10 pb-14 sm:pb-16 md:pb-24">
+        <div className="bg-mw-surface border border-mw-border rounded-lg p-4 sm:p-8 md:p-10 grid grid-cols-1 min-[360px]:grid-cols-2 md:grid-cols-3 gap-3 sm:gap-6">
           {content.processSteps.map((step, index) => {
             const Icon = PROCESS_ICONS[step.icon];
             return (
-              <Reveal key={step.id} delayMs={(index % 3) * 70}>
-                <div className="p-4 flex flex-col items-center text-center gap-2.5 rounded-md bg-mw-white border border-mw-border">
-                  <Icon className="w-6 h-6 text-mw-blue" aria-hidden="true" />
-                  <span className="mw-h4 font-bold text-mw-navy">
+              <Reveal key={step.id} delayMs={(index % 3) * 70} className="min-w-0">
+                <div className="p-3.5 sm:p-4 flex flex-col items-center text-center gap-2 rounded-md bg-mw-white border border-mw-border">
+                  <Icon className="w-6 h-6 text-mw-blue shrink-0" aria-hidden="true" />
+                  <span className="mw-h4 font-bold text-mw-navy break-words">
                     {step.label}
                   </span>
                 </div>

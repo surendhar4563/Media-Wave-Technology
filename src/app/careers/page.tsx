@@ -36,7 +36,7 @@ export default async function CareersPage() {
           aria-hidden="true"
           className="pointer-events-none absolute inset-0 bg-[rgba(20,26,56,0.65)]"
         />
-        <div className="relative z-10 w-full max-w-7xl mx-auto px-gutter-lg md:px-12 py-6 sm:py-8 flex flex-col justify-center">
+        <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-gutter-lg md:px-12 py-6 sm:py-8 flex flex-col justify-center">
           <div className="flex flex-col items-start text-left gap-3">
             <Reveal>
               <h1 className="mw-hero-heading-shadow mw-h1 text-white">

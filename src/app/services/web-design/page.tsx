@@ -26,7 +26,7 @@ export default function WebDesignPage() {
       <ServicePageBanner title={content.title} />
 
       {/* Intro Split */}
-      <section className="w-full px-6 md:px-10 lg:px-[10vw] py-14 md:py-20">
+      <section className="w-full px-4 sm:px-6 md:px-10 lg:px-[10vw] py-12 sm:py-14 md:py-20">
         <Reveal className="text-center max-w-3xl mx-auto mb-10 md:mb-12">
           <h2 className="mt-0 mw-h2 text-mw-navy uppercase text-balance">
             {content.intro.headingPrefix}{" "}
@@ -42,7 +42,7 @@ export default function WebDesignPage() {
 
         <div className="w-full grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-stretch">
           <Reveal className="h-full min-w-0">
-            <div className="relative w-full h-full min-h-[240px] sm:min-h-[280px] lg:min-h-0 overflow-hidden rounded-xl border border-mw-border bg-mw-surface">
+            <div className="relative w-full aspect-[16/10] lg:aspect-auto lg:h-full overflow-hidden rounded-xl border border-mw-border bg-mw-surface">
               {introImage ? (
                 /* eslint-disable-next-line @next/next/no-img-element */
                 <img
@@ -87,7 +87,7 @@ export default function WebDesignPage() {
       </section>
 
       {/* Website Designers in Chennai */}
-      <section className="w-full px-6 md:px-10 lg:px-[10vw] pb-16 md:pb-20">
+      <section className="w-full px-4 sm:px-6 md:px-10 lg:px-[10vw] pb-14 sm:pb-16 md:pb-20">
         <Reveal>
           <h2 className="mw-h2 text-mw-navy text-center uppercase mb-10 md:mb-14">
             {content.sectionHeading}

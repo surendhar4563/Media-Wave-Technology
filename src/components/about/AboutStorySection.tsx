@@ -23,7 +23,7 @@ export function AboutStorySection({
 }: AboutStorySectionProps) {
   return (
     <section className="bg-mw-surface/80 border-y border-mw-border">
-      <div className="max-w-6xl mx-auto px-5 sm:px-6 py-14 md:py-16 flex flex-col gap-8 md:gap-10">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-14 md:py-16 flex flex-col gap-8 md:gap-10">
         <Reveal className="flex flex-col gap-2 max-w-2xl">
           <span className="mw-label uppercase tracking-[0.12em] text-mw-blue">
             {eyebrow}
@@ -45,7 +45,7 @@ export function AboutStorySection({
             const Icon = PILLAR_ICONS[pillar.icon];
             return (
               <Reveal key={pillar.id} delayMs={index * 60} className="h-full">
-                <article className="p-7 sm:p-8 rounded-lg bg-mw-white border border-mw-border flex flex-col gap-4 h-full mw-card-hover hover:border-mw-cyan/60">
+                <article className="p-5 sm:p-8 rounded-lg bg-mw-white border border-mw-border flex flex-col gap-4 h-full mw-card-hover hover:border-mw-cyan/60">
                   <div className="w-10 h-10 rounded-md bg-mw-cyan-tint text-mw-blue flex items-center justify-center">
                     <Icon className="w-5 h-5" aria-hidden="true" />
                   </div>

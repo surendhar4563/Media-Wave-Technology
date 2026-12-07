@@ -80,7 +80,7 @@ export default function SoftwareSolutionsPage() {
       <ServicePageBanner title={content.title} />
 
       {/* Transformative Custom Software Solutions Split */}
-      <section className="w-full px-6 md:px-10 lg:px-[10vw] py-14 md:py-20">
+      <section className="w-full px-4 sm:px-6 md:px-10 lg:px-[10vw] py-12 sm:py-14 md:py-20">
         <div className="w-full grid grid-cols-1 lg:grid-cols-[minmax(0,45fr)_minmax(0,35fr)] gap-10 lg:gap-12 items-start">
           <div className="min-w-0 flex flex-col gap-5">
             <Reveal>
@@ -166,7 +166,7 @@ export default function SoftwareSolutionsPage() {
                         </div>
 
                         {/* Middle content + right icon & downward chevron */}
-                        <div className="pl-[52px] pr-4 py-4 sm:pl-[62px] sm:pr-5 sm:py-5 flex items-center justify-between gap-3 sm:gap-4">
+                        <div className="pl-[48px] pr-3.5 py-4 sm:pl-[62px] sm:pr-5 sm:py-5 flex items-center justify-between gap-3 sm:gap-4">
                           <div className="flex-1 min-w-0 flex flex-col gap-1">
                             <h3
                               className={`mw-h4 font-bold uppercase tracking-wide ${theme.title}`}
@@ -180,7 +180,7 @@ export default function SoftwareSolutionsPage() {
                           </div>
 
                           <div
-                            className="shrink-0 flex flex-col items-center justify-center gap-1.5 pl-3 sm:pl-4 border-l border-mw-border/60 w-12 sm:w-14"
+                            className="hidden min-[400px]:flex shrink-0 flex-col items-center justify-center gap-1.5 pl-3 sm:pl-4 border-l border-mw-border/60 w-12 sm:w-14"
                             aria-hidden="true"
                           >
                             <Icon
@@ -203,8 +203,8 @@ export default function SoftwareSolutionsPage() {
       </section>
 
       {/* Who It's For */}
-      <section className="bg-mw-surface/50 border-y border-mw-border/70 py-14 md:py-20 mb-14 md:mb-16">
-        <div className="max-w-5xl mx-auto px-6 md:px-10">
+      <section className="bg-mw-surface/50 border-y border-mw-border/70 py-12 sm:py-14 md:py-20 mb-12 sm:mb-14 md:mb-16">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 md:px-10">
           <Reveal className="text-center max-w-2xl mx-auto mb-10 md:mb-12 flex flex-col gap-3">
             <h2 className="mw-h2 text-mw-navy">
               {content.whoItsFor.heading}
@@ -223,7 +223,7 @@ export default function SoftwareSolutionsPage() {
                   delayMs={(index % 2) * 80}
                   className="h-full"
                 >
-                  <article className="h-full bg-mw-white border border-mw-border rounded-xl p-7 sm:p-8 shadow-[0_4px_16px_rgba(20,26,56,0.04)] flex flex-col gap-4 transition-colors duration-150 hover:border-mw-cyan/60">
+                  <article className="h-full bg-mw-white border border-mw-border rounded-xl p-5 sm:p-8 shadow-[0_4px_16px_rgba(20,26,56,0.04)] flex flex-col gap-4 transition-colors duration-150 hover:border-mw-cyan/60">
                     <div className="w-11 h-11 rounded-lg bg-mw-cyan-tint border border-mw-cyan/25 flex items-center justify-center text-mw-blue shrink-0">
                       <Icon className="w-5 h-5" aria-hidden="true" />
                     </div>

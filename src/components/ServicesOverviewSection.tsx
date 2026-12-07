@@ -16,7 +16,7 @@ export function ServicesOverviewSection() {
       aria-labelledby="services-overview-heading"
       className="scroll-mt-[12vh] bg-mw-surface border-b border-mw-border"
     >
-      <div className="w-full max-w-5xl lg:max-w-none mx-auto px-5 sm:px-8 lg:px-10 pt-24 md:pt-28 lg:pt-32 pb-20 md:pb-24 lg:pb-28 flex flex-col gap-12 md:gap-16">
+      <div className="w-full max-w-5xl lg:max-w-none mx-auto px-4 sm:px-8 lg:px-10 pt-16 sm:pt-24 md:pt-28 lg:pt-32 pb-16 sm:pb-20 md:pb-24 lg:pb-28 flex flex-col gap-10 sm:gap-12 md:gap-16">
         <Reveal className="text-center max-w-2xl mx-auto">
           <h2
             id="services-overview-heading"
@@ -73,7 +73,7 @@ export function ServicesOverviewSection() {
                   </div>
 
                   {/* Centered Card Content */}
-                  <div className="flex flex-1 flex-col items-center text-center px-6 pt-4 pb-7">
+                  <div className="flex flex-1 flex-col items-center text-center px-5 sm:px-6 pt-4 pb-6 sm:pb-7">
                     <h3 className="mw-h3 font-bold text-mw-navy text-center">
                       {item.title}
                     </h3>
@@ -84,7 +84,7 @@ export function ServicesOverviewSection() {
 
                     <Link
                       href={item.href}
-                      className="mt-auto pt-6 inline-flex items-center justify-center mw-btn-text text-mw-blue transition-colors duration-200 hover:text-mw-cyan underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mw-cyan rounded-sm"
+                      className="mt-auto pt-5 pb-1 px-3 inline-flex min-h-[44px] items-center justify-center mw-btn-text text-mw-blue transition-colors duration-200 hover:text-mw-cyan underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mw-cyan rounded-sm"
                     >
                       View Service
                     </Link>

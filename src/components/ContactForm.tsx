@@ -228,7 +228,7 @@ export function ContactForm() {
       <div
         role="status"
         aria-live="polite"
-        className="flex flex-col gap-gutter-lg rounded-DEFAULT bg-mw-white border border-mw-cyan p-gutter-xl shadow-sm"
+        className="flex flex-col gap-gutter-lg rounded-DEFAULT bg-mw-white border border-mw-cyan p-5 sm:p-gutter-xl shadow-sm"
       >
         <div className="flex items-start gap-gutter-md">
           <div className="w-10 h-10 rounded-DEFAULT bg-mw-cyan-tint text-mw-blue flex items-center justify-center shrink-0">
@@ -559,7 +559,7 @@ export function ContactForm() {
         <button
           type="submit"
           disabled={isSubmitting}
-          className="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3 rounded-DEFAULT bg-mw-cyan text-mw-cyan-ink mw-btn-text uppercase transition-colors duration-state-change hover:bg-mw-cyan-hover disabled:opacity-60 disabled:cursor-not-allowed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mw-navy"
+          className="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3 rounded-DEFAULT bg-mw-cyan text-mw-cyan-ink mw-btn-text uppercase transition-colors duration-state-change hover:bg-mw-cyan-hover disabled:opacity-60 disabled:cursor-not-allowed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mw-navy"
         >
           <span>
             {isSubmitting ? "Sending Inquiry..." : contactContent.form.submitLabel}

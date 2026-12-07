@@ -84,9 +84,9 @@ export function SiteHeader() {
   return (
     <>
       <header className="sticky top-0 z-40 w-full mw-nav-height bg-mw-white/95 backdrop-blur-md border-b border-mw-border transition-[height] duration-200 ease-out motion-reduce:transition-none">
-        <div className="relative w-full h-full px-5 sm:px-8 lg:px-12 xl:px-16 grid grid-cols-[1fr_auto_1fr] items-center">
+        <div className="relative w-full h-full px-4 sm:px-8 lg:px-12 xl:px-16 flex items-center justify-between gap-3 lg:grid lg:grid-cols-[1fr_auto_1fr]">
           {/* Left: Brand Logo */}
-          <div className="justify-self-start flex items-center">
+          <div className="justify-self-start flex items-center min-w-0">
             <Link
               href="/"
               aria-label={`${siteConfig.brand.fullName} — Home`}
@@ -96,7 +96,7 @@ export function SiteHeader() {
               <img
                 src={siteConfig.brand.logoLightBg}
                 alt={siteConfig.brand.fullName}
-                className="block h-8 sm:h-9 lg:h-[44px] w-auto object-contain transition-[height] duration-200 ease-out motion-reduce:transition-none"
+                className="block h-8 sm:h-9 lg:h-[44px] max-w-[190px] sm:max-w-none w-auto object-contain transition-[height] duration-200 ease-out motion-reduce:transition-none"
               />
             </Link>
           </div>
@@ -104,7 +104,7 @@ export function SiteHeader() {
           {/* Center: Desktop Navigation Links with 6-Item Services Dropdown */}
           <nav
             aria-label="Primary navigation"
-            className="mw-nav-desktop-links justify-self-center flex items-center gap-2 xl:gap-3"
+            className="mw-nav-desktop-links justify-self-center items-center gap-2 xl:gap-3"
           >
             {siteConfig.navLinks.map((item) => {
               const isActive =
@@ -211,8 +211,8 @@ export function SiteHeader() {
           </nav>
 
           {/* Right: Request Quote CTA + Tablet/Mobile Hamburger Trigger */}
-          <div className="justify-self-end relative flex items-center justify-end">
-            <div className="mw-nav-desktop-cta flex items-center">
+          <div className="justify-self-end relative flex items-center justify-end shrink-0">
+            <div className="mw-nav-desktop-cta items-center">
               <Link
                 href={siteConfig.primaryCta.href}
                 className="mw-cta-btn mw-nav-quote-btn mw-btn-text inline-flex items-center justify-center text-center whitespace-nowrap py-[16px] px-[25px] rounded-tl-[10px] rounded-tr-[10px] rounded-br-[10px] rounded-bl-none bg-mw-cyan text-mw-cyan-ink hover:bg-mw-cyan-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mw-navy focus-visible:ring-offset-2 focus-visible:ring-offset-mw-white"
@@ -227,7 +227,7 @@ export function SiteHeader() {
               aria-label="Open navigation menu"
               aria-expanded={mobileOpen}
               aria-controls="mobile-nav-drawer"
-              className="mw-nav-mobile-trigger inline-flex items-center justify-center w-10 h-10 rounded-md bg-mw-surface text-mw-navy border border-mw-border hover:bg-mw-surface-alt focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mw-cyan focus-visible:ring-offset-2 focus-visible:ring-offset-mw-white"
+              className="mw-nav-mobile-trigger items-center justify-center w-11 h-11 rounded-md bg-mw-surface text-mw-navy border border-mw-border hover:bg-mw-surface-alt focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mw-cyan focus-visible:ring-offset-2 focus-visible:ring-offset-mw-white"
             >
               <Menu className="w-5 h-5 shrink-0" aria-hidden="true" />
             </button>
@@ -242,7 +242,7 @@ export function SiteHeader() {
         aria-modal="true"
         aria-labelledby="mobile-nav-title"
         aria-hidden={!mobileOpen}
-        className={`fixed inset-0 z-50 lg:hidden transition-opacity duration-surface-enter ease-surface-enter motion-reduce:transition-none ${
+        className={`fixed inset-0 z-50 overflow-hidden lg:hidden transition-opacity duration-surface-enter ease-surface-enter motion-reduce:transition-none ${
           mobileOpen
             ? "opacity-100 visible pointer-events-auto"
             : "opacity-0 invisible pointer-events-none"
@@ -254,7 +254,7 @@ export function SiteHeader() {
           onClick={() => setMobileOpen(false)}
         />
         <aside
-          className={`absolute top-0 right-0 h-full w-80 max-w-[85vw] bg-mw-white border-l border-mw-border text-mw-navy p-gutter-xl flex flex-col shadow-2xl transition-transform duration-surface-enter ease-surface-enter motion-reduce:transition-none overflow-y-auto ${
+          className={`absolute top-0 right-0 h-full w-80 max-w-[85vw] bg-mw-white border-l border-mw-border text-mw-navy p-5 sm:p-gutter-xl flex flex-col shadow-2xl transition-transform duration-surface-enter ease-surface-enter motion-reduce:transition-none overflow-y-auto ${
             mobileOpen ? "translate-x-0" : "translate-x-full"
           }`}
         >
@@ -270,7 +270,7 @@ export function SiteHeader() {
               tabIndex={mobileOpen ? 0 : -1}
               onClick={() => setMobileOpen(false)}
               aria-label="Close navigation menu"
-              className="inline-flex items-center justify-center w-9 h-9 rounded-md bg-mw-surface text-mw-navy border border-mw-border hover:bg-mw-surface-alt transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mw-cyan"
+              className="inline-flex items-center justify-center w-11 h-11 rounded-md bg-mw-surface text-mw-navy border border-mw-border hover:bg-mw-surface-alt transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mw-cyan"
             >
               <X className="w-5 h-5" aria-hidden="true" />
             </button>

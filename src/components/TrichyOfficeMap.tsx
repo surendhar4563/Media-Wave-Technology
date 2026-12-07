@@ -31,7 +31,7 @@ export function TrichyOfficeMap({
   return (
     <div className="rounded-xl border border-mw-border bg-mw-white shadow-[0_8px_24px_rgba(20,26,56,0.06)] overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-stretch">
       {/* Trichy Address Details & Map Actions */}
-      <div className="lg:col-span-5 p-7 sm:p-8 lg:p-10 flex flex-col justify-between gap-6 border-b lg:border-b-0 lg:border-r border-mw-border">
+      <div className="lg:col-span-5 p-5 sm:p-8 lg:p-10 flex flex-col justify-between gap-6 border-b lg:border-b-0 lg:border-r border-mw-border">
         <div className="flex flex-col gap-3">
           <div className="flex items-center gap-2 mw-label uppercase tracking-[0.1em] text-mw-blue">
             <MapPin className="w-4 h-4 text-mw-cyan shrink-0" aria-hidden="true" />
@@ -46,17 +46,17 @@ export function TrichyOfficeMap({
             {address}
           </p>
 
-          <div className="pt-2 flex flex-col gap-2">
+          <div className="pt-2 flex flex-col gap-1.5">
             <a
               href={phoneHref}
-              className="inline-flex items-center gap-2.5 font-body text-[15px] font-semibold text-mw-navy hover:text-mw-blue transition-colors w-fit rounded-sm"
+              className="inline-flex items-center gap-2.5 py-1 font-body text-[15px] font-semibold text-mw-navy hover:text-mw-blue transition-colors w-fit rounded-sm"
             >
               <Phone className="w-4 h-4 text-mw-cyan shrink-0" aria-hidden="true" />
               <span>{phoneDisplay}</span>
             </a>
             <a
               href={`mailto:${email}`}
-              className="inline-flex items-center gap-2.5 font-body text-[15px] font-semibold text-mw-navy hover:text-mw-blue transition-colors w-fit rounded-sm"
+              className="inline-flex items-center gap-2.5 py-1 font-body text-[15px] font-semibold text-mw-navy hover:text-mw-blue transition-colors w-fit rounded-sm break-all sm:break-normal"
             >
               <Mail className="w-4 h-4 text-mw-cyan shrink-0" aria-hidden="true" />
               <span>{email}</span>
@@ -88,7 +88,7 @@ export function TrichyOfficeMap({
       </div>
 
       {/* Interactive Image-Card Framed Map */}
-      <div className="lg:col-span-7 p-5 sm:p-6 lg:p-8 bg-mw-surface/50 flex flex-col justify-center gap-3">
+      <div className="lg:col-span-7 p-4 sm:p-6 lg:p-8 bg-mw-surface/50 flex flex-col justify-center gap-3">
         <div className="relative w-full aspect-[4/3] sm:aspect-[16/10] rounded-xl border border-mw-border bg-mw-surface-alt shadow-[0_10px_28px_rgba(20,26,56,0.10)] overflow-hidden">
           <iframe
             src={embedUrl}
@@ -100,7 +100,7 @@ export function TrichyOfficeMap({
           />
         </div>
 
-        <div className="flex items-center justify-between gap-3 px-1">
+        <div className="flex flex-wrap items-center justify-between gap-2 sm:gap-3 px-1">
           <span className="mw-caption text-mw-subtle">
             Interactive map · Pinch or use controls to zoom
           </span>

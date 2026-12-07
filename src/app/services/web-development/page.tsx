@@ -34,7 +34,7 @@ export default function WebDevelopmentPage() {
       <ServicePageBanner title={content.title} />
 
       {/* Intro Split */}
-      <section className="w-full px-6 md:px-10 lg:px-[10vw] py-14 md:py-20">
+      <section className="w-full px-4 sm:px-6 md:px-10 lg:px-[10vw] py-12 sm:py-14 md:py-20">
         <Reveal className="text-center max-w-3xl mx-auto mb-10 md:mb-12">
           <h2 className="mt-0 mw-h2 text-mw-navy text-balance">
             {content.intro.headingPrefix}{" "}
@@ -50,7 +50,7 @@ export default function WebDevelopmentPage() {
 
         <div className="w-full grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-stretch">
           <Reveal className="h-full min-w-0">
-            <div className="relative w-full h-full min-h-[240px] sm:min-h-[280px] lg:min-h-0 overflow-hidden rounded-xl border border-mw-border bg-mw-surface">
+            <div className="relative w-full aspect-[16/10] lg:aspect-auto lg:h-full overflow-hidden rounded-xl border border-mw-border bg-mw-surface">
               {introImage ? (
                 /* eslint-disable-next-line @next/next/no-img-element */
                 <img
@@ -95,7 +95,7 @@ export default function WebDevelopmentPage() {
       </section>
 
       {/* Profits of PHP MySql Development India */}
-      <section className="max-w-6xl mx-auto px-6 md:px-10 pb-16 md:pb-20">
+      <section className="max-w-6xl mx-auto px-4 sm:px-6 md:px-10 pb-14 sm:pb-16 md:pb-20">
         <Reveal>
           <h2 className="mw-h2 text-mw-navy mb-6">
             {content.phpBenefitsHeading}
@@ -119,7 +119,7 @@ export default function WebDevelopmentPage() {
       </section>
 
       {/* Value Pillars */}
-      <section className="max-w-4xl mx-auto px-6 md:px-10 pb-16 md:pb-20 flex flex-col gap-12">
+      <section className="max-w-4xl mx-auto px-4 sm:px-6 md:px-10 pb-14 sm:pb-16 md:pb-20 flex flex-col gap-10 sm:gap-12">
         {content.pillars.map((pillar, index) => {
           const Icon = PILLAR_ICONS[pillar.icon];
           return (

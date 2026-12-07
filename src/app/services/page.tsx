@@ -28,7 +28,7 @@ export default function ServicesPage() {
           aria-hidden="true"
           className="pointer-events-none absolute inset-0 bg-[rgba(20,26,56,0.65)]"
         />
-        <div className="relative z-10 w-full max-w-7xl mx-auto px-gutter-lg md:px-12 py-6 sm:py-8 flex flex-col gap-gutter-lg">
+        <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-gutter-lg md:px-12 py-6 sm:py-8 flex flex-col gap-gutter-lg">
           <div className="flex flex-col gap-gutter-md">
             <Reveal delayMs={0}>
               <span className="mw-label text-mw-cyan-light uppercase tracking-[0.12em]">
@@ -50,17 +50,17 @@ export default function ServicesPage() {
       </section>
 
       {/* Six Service Cards */}
-      <section className="bg-mw-white max-w-7xl mx-auto px-gutter-lg md:px-12 py-section-sm md:py-section-lg">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+      <section className="bg-mw-white max-w-7xl mx-auto px-4 sm:px-gutter-lg md:px-12 py-12 sm:py-section-sm md:py-section-lg">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-gutter-lg items-stretch">
           {servicesList.map((service, index) => (
             <Reveal
               key={service.id}
               delayMs={(index % 3) * 70}
-              className="h-full"
+              className="h-full min-w-0"
             >
               <article
                 id={service.id}
-                className="scroll-mt-24 h-full flex flex-col justify-between gap-gutter-lg p-gutter-xl rounded-lg bg-mw-white border border-mw-border mw-card-hover hover:border-mw-cyan"
+                className="scroll-mt-24 h-full flex flex-col justify-between gap-gutter-lg p-5 sm:p-gutter-xl rounded-lg bg-mw-white border border-mw-border mw-card-hover hover:border-mw-cyan"
               >
                 <div className="flex flex-col gap-gutter-md">
                   <div className="flex items-center justify-between">
@@ -79,13 +79,13 @@ export default function ServicesPage() {
                   </p>
                 </div>
 
-                <footer className="pt-gutter-md border-t border-mw-border flex items-center justify-between gap-gutter-md">
+                <footer className="pt-gutter-md border-t border-mw-border flex flex-wrap items-center justify-between gap-3">
                   <span className="mw-label text-mw-subtle uppercase">
                     {service.tags}
                   </span>
                   <Link
                     href={`/contact?service=${service.id}`}
-                    className="inline-flex items-center gap-gutter-xs mw-btn-text uppercase text-mw-blue hover:text-mw-navy transition-colors rounded-sm shrink-0"
+                    className="inline-flex min-h-[44px] items-center gap-gutter-xs mw-btn-text uppercase text-mw-blue hover:text-mw-navy transition-colors rounded-sm shrink-0"
                   >
                     <span>Inquire</span>
                     <ArrowRight className="w-4 h-4 text-mw-cyan" aria-hidden="true" />

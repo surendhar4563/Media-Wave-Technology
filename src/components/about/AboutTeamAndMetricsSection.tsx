@@ -28,7 +28,7 @@ export function AboutTeamAndMetricsSection({
 }: AboutTeamAndMetricsSectionProps) {
   return (
     <section aria-labelledby="about-intro-heading" className="bg-mw-white">
-      <div className="max-w-6xl mx-auto px-5 sm:px-6 pt-14 md:pt-20 pb-12 md:pb-14">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 pt-12 sm:pt-14 md:pt-20 pb-10 sm:pb-12 md:pb-14">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-16 items-start">
           {/* Left column: About photo / placeholder */}
           <Reveal className="lg:col-span-6">

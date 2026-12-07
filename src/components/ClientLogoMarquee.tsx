@@ -181,7 +181,7 @@ export function ClientLogoMarquee({ logos }: ClientLogoMarqueeProps) {
     <div
       ref={isDuplicate ? undefined : firstHalfRef}
       aria-hidden={isDuplicate ? true : undefined}
-      className="flex shrink-0 items-center gap-16 sm:gap-20 lg:gap-28 pr-16 sm:pr-20 lg:pr-28"
+      className="flex shrink-0 items-center gap-10 sm:gap-20 lg:gap-28 pr-10 sm:pr-20 lg:pr-28"
     >
       {repeatedGroup.map((logo, index) => (
         <div
@@ -193,7 +193,7 @@ export function ClientLogoMarquee({ logos }: ClientLogoMarqueeProps) {
             src={logo.src}
             alt={isDuplicate ? "" : logo.alt}
             draggable={false}
-            className={`max-h-14 sm:max-h-16 w-auto h-auto object-contain opacity-90 transition-opacity duration-200 hover:opacity-100 ${
+            className={`max-h-11 sm:max-h-14 md:max-h-16 max-w-[140px] sm:max-w-[180px] w-auto h-auto object-contain opacity-90 transition-opacity duration-200 hover:opacity-100 ${
               logo.src.toLowerCase().includes("deloitte") ? "brightness-0" : ""
             }`}
           />

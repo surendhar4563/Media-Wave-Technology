@@ -4,7 +4,7 @@ import { Reveal } from "@/components/Reveal";
 
 export default function NotFound() {
   return (
-    <section className="max-w-7xl mx-auto px-gutter-lg md:px-12 py-section-lg flex flex-col items-start gap-gutter-lg">
+    <section className="max-w-7xl mx-auto px-4 sm:px-gutter-lg md:px-12 py-16 sm:py-section-lg flex flex-col items-start gap-gutter-lg">
       <Reveal delayMs={0}>
         <span className="mw-label text-mw-blue uppercase">
           404 · Page Not Found

@@ -68,8 +68,8 @@ export function SiteFooter() {
 
   return (
     <footer className="w-full bg-mw-navy-deep text-slate-300 border-t border-white/10">
-      <div className="w-full px-[5vw] py-16 md:py-20">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-10">
+      <div className="w-full px-[5vw] py-12 sm:py-16 md:py-20">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10">
           {/* Column 1: Logo, Company Description, Social Icons */}
           <Reveal delayMs={0} className="min-w-0 flex flex-col items-start">
             <Link
@@ -93,7 +93,7 @@ export function SiteFooter() {
             <div className="mt-6 flex items-center gap-3">
               {FOOTER_SOCIALS.map((social) => {
                 const badgeClass =
-                  "h-9 w-9 rounded-full bg-mw-blue-mid text-white flex items-center justify-center transition-colors duration-200 hover:bg-mw-cyan focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mw-cyan-light focus-visible:ring-offset-2 focus-visible:ring-offset-mw-navy-deep";
+                  "h-11 w-11 rounded-full bg-mw-blue-mid text-white flex items-center justify-center transition-colors duration-200 hover:bg-mw-cyan focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mw-cyan-light focus-visible:ring-offset-2 focus-visible:ring-offset-mw-navy-deep";
 
                 return social.href ? (
                   <a
@@ -125,12 +125,12 @@ export function SiteFooter() {
             <h2 className="mw-h4 uppercase tracking-[0.06em] text-white">
               SERVICES
             </h2>
-            <ul className="mt-5 flex flex-col gap-3">
+            <ul className="mt-4 flex flex-col gap-1.5">
               {FOOTER_SERVICES.map((service) => (
                 <li key={service.href}>
                   <Link
                     href={service.href}
-                    className="font-body text-[15px] lg:text-[16px] font-medium text-slate-300/85 hover:text-mw-cyan-light transition-colors duration-150 inline-block focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mw-cyan rounded-sm"
+                    className="font-body text-[15px] lg:text-[16px] font-medium text-slate-300/85 hover:text-mw-cyan-light transition-colors duration-150 inline-flex items-center py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mw-cyan rounded-sm"
                   >
                     {service.label}
                   </Link>
@@ -158,7 +158,7 @@ export function SiteFooter() {
               <li>
                 <a
                   href="tel:+918072649505"
-                  className="inline-flex items-center gap-3 hover:text-mw-cyan-light transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mw-cyan rounded-sm"
+                  className="inline-flex items-center gap-3 py-1 hover:text-mw-cyan-light transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mw-cyan rounded-sm"
                 >
                   <Phone
                     className="w-5 h-5 shrink-0 text-slate-300/90"
@@ -170,7 +170,7 @@ export function SiteFooter() {
               <li>
                 <a
                   href="mailto:info@mediawavetech.com"
-                  className="inline-flex items-center gap-3 hover:text-mw-cyan-light transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mw-cyan rounded-sm"
+                  className="inline-flex items-center gap-3 py-1 hover:text-mw-cyan-light transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mw-cyan rounded-sm break-all sm:break-normal"
                 >
                   <AtSign
                     className="w-5 h-5 shrink-0 text-slate-300/90"
@@ -201,7 +201,7 @@ export function SiteFooter() {
               <li>
                 <a
                   href="tel:+916369153235"
-                  className="inline-flex items-center gap-3 hover:text-mw-cyan-light transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mw-cyan rounded-sm"
+                  className="inline-flex items-center gap-3 py-1 hover:text-mw-cyan-light transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mw-cyan rounded-sm"
                 >
                   <Phone
                     className="w-5 h-5 shrink-0 text-slate-300/90"
@@ -213,7 +213,7 @@ export function SiteFooter() {
               <li>
                 <a
                   href="mailto:info@mediawavetech.com"
-                  className="inline-flex items-center gap-3 hover:text-mw-cyan-light transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mw-cyan rounded-sm"
+                  className="inline-flex items-center gap-3 py-1 hover:text-mw-cyan-light transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mw-cyan rounded-sm break-all sm:break-normal"
                 >
                   <AtSign
                     className="w-5 h-5 shrink-0 text-slate-300/90"

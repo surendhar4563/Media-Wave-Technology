@@ -47,16 +47,16 @@ export function AboutPartnersAndCtaSection({
           ) : null}
         </Reveal>
 
-        <div className="w-full grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 items-center">
+        <div className="w-full grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-8 items-center">
           {clientLogos.length > 0
             ? clientLogos.slice(0, placeholderCount).map((logo, index) => (
                 <Reveal key={logo.src} delayMs={index * 70} className="min-w-0">
-                  <div className="w-full flex items-center justify-center py-4 sm:py-5 px-3">
+                  <div className="w-full flex items-center justify-center py-3 sm:py-5 px-2 sm:px-3">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
                       src={logo.src}
                       alt={logo.alt}
-                      className={`max-h-14 sm:max-h-16 max-w-full w-auto h-auto object-contain ${
+                      className={`max-h-11 sm:max-h-14 md:max-h-16 max-w-full w-auto h-auto object-contain ${
                         logo.src.toLowerCase().includes("deloitte")
                           ? "brightness-0 opacity-85"
                           : ""
@@ -78,9 +78,9 @@ export function AboutPartnersAndCtaSection({
       </div>
 
       {/* CTA Banner */}
-      <div className="max-w-6xl mx-auto px-5 sm:px-6 pb-16 md:pb-20">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 pb-14 sm:pb-16 md:pb-20">
         <Reveal delayMs={60}>
-          <article className="w-full p-7 sm:p-8 md:px-12 md:py-10 rounded-lg bg-mw-blue text-white flex flex-col md:flex-row md:items-center justify-between gap-6">
+          <article className="w-full p-6 sm:p-8 md:px-12 md:py-10 rounded-lg bg-mw-blue text-white flex flex-col md:flex-row md:items-center justify-between gap-6">
             <div className="flex flex-col gap-1.5">
               <h3 className="mw-h3 font-bold text-white text-balance">
                 {cta.headline}

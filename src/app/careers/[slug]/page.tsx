@@ -55,7 +55,7 @@ export default async function CareerRoleDetailsPage({
           aria-hidden="true"
           className="pointer-events-none absolute inset-0 bg-[rgba(20,26,56,0.65)]"
         />
-        <div className="relative z-10 w-full max-w-7xl mx-auto px-gutter-lg md:px-12 py-6 sm:py-8 flex flex-col justify-center">
+        <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-gutter-lg md:px-12 py-6 sm:py-8 flex flex-col justify-center">
           <div className="flex flex-col items-start text-left gap-3">
             <Reveal>
               <h1
@@ -100,7 +100,7 @@ export default async function CareerRoleDetailsPage({
 
       {/* Role Details */}
       <section className="bg-mw-white border-b border-mw-border">
-        <div className="max-w-5xl mx-auto px-5 sm:px-6 lg:px-10 py-14 md:py-20">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-10 py-12 sm:py-14 md:py-20">
           <div className="w-full flex flex-col gap-7">
             <Reveal delayMs={0}>
               <div>
@@ -186,7 +186,7 @@ export default async function CareerRoleDetailsPage({
             <Reveal delayMs={80}>
               <div
                 aria-labelledby="minimum-requirements-heading"
-                className="p-6 sm:p-7 rounded-lg bg-mw-white border border-mw-border flex flex-col gap-6"
+                className="p-5 sm:p-7 rounded-lg bg-mw-white border border-mw-border flex flex-col gap-6"
               >
                 <h3
                   id="minimum-requirements-heading"

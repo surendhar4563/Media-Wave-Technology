@@ -19,7 +19,7 @@ export function ServicePageBanner({ title }: ServicePageBannerProps) {
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 bg-[rgba(20,26,56,0.65)]"
       />
-      <div className="relative z-10 max-w-6xl mx-auto w-full px-6 md:px-10 py-6 sm:py-8">
+      <div className="relative z-10 max-w-6xl mx-auto w-full px-4 sm:px-6 md:px-10 py-6 sm:py-8">
         <Reveal>
           <h1 className="mw-hero-heading-shadow mw-h1 text-white mb-2.5">
             {title}
